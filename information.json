@@ -1,0 +1,12 @@
+{
+    "id": "e_java",
+    "version": "1.0.0",
+    "author": "tom",
+    "name": "Java downloader (Dev)",
+    "dependencies": [],
+    "minCliVersion": "2.2.0",
+    "minPhpVersion": "8.2.0",
+    "operatingSystems": [],
+    "architectures": [],
+    "description": "Installs Java onto a system."
+}
