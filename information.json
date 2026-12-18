@@ -6,7 +6,11 @@
     "dependencies": [],
     "minCliVersion": "2.8.0",
     "minPhpVersion": "8.2.0",
-    "operatingSystems": [],
+    "operatingSystems": [
+        "windows",
+        "ubuntu",
+        "fedora"
+    ],
     "architectures": [],
     "description": "Java can be installed on Fedora: its own OpenJDK where it has the version, and Eclipse Temurin from Adoptium's repository for the others (such as 8, 17 and 21)"
 }
